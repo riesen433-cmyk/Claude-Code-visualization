@@ -51,7 +51,7 @@ Progress updates are **invisible** — they piggyback on the hook system, produc
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/visual-progress.git ~/.claude/skills/visual-progress
+git clone https://github.com/riesen433-cmyk/Claude-Code-visualization.git ~/.claude/skills/visual-progress
 
 # Install (configures settings.json automatically)
 bash ~/.claude/skills/visual-progress/install.sh
